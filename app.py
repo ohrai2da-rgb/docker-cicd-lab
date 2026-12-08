@@ -66,7 +66,7 @@ def info():
 
 @app.get("/api/add/<int:a>/<int:b>")
 def add(a, b):
-    return jsonify({"a": a, "b": b, "result": a + b})
+    return jsonify({"a": a, "b": b, "result": a - b})
 
 
 if __name__ == "__main__":
